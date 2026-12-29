@@ -43,7 +43,7 @@ export interface MultiplayerCallbacks {
   onWorldClock?: (day: number, timeOfDay: number) => void;
 }
 
-const SERVER_URL = "https://scrapland--3.onrender.com";
+const SERVER_URL = "https://scrapland-5.onrender.com";
 const PLAYER_ID_KEY = 'wildreach_mp_player_id';
 const PLAYER_NAME_KEY = 'wildreach_mp_player_name';
 const PRIVATE_SERVERS_KEY = 'wildreach_private_servers';
